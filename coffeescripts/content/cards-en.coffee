@@ -74,6 +74,7 @@ exportObj.translations.English =
         "Hyperdrive": "Hyperdrive"
         "Team": "Team"
         "Cargo": "Cargo"
+        "BlackMarket": "Modification Hardpoint"
 
 
     sources: 
@@ -1693,6 +1694,9 @@ exportObj.cardLoaders.English = () ->
         "7th Sky Corps Pilot":
            display_name: """7th Sky Corps Pilot"""
            text: """<i class="descriptive-text">The Z-95 starfighter has earned respect for adaptability and endurance, and the Republic's clone trooper model is designated to fit its pilots' unique capabilities.</i>"""
+        "The Mandalorian (Customize N-1 Fighter)":
+           display_name: """The Mandalorian"""
+           text: """While you defend or perform a primary attack, if there are 2 or more enemy ships in your %FRONTARC% at range 0-2, you may add 1 %FOCUS% result."""
 
         # Battle of Yavin Pilots
         "Garven Dreis (BoY)":
@@ -4054,7 +4058,9 @@ exportObj.cardLoaders.English = () ->
         "Formed Up":
            display_name: "Formed Up"
            text: """At the end of the End Phase, if there is another friendly <strong>TIE/ln Fighter</strong> ship at range 0-1, you may remove 1 stress token."""
-
+        "Bllack Market Modifications":
+           display_name: "Black Market Modifications"
+           text: """You can equip 1 %ILLICIT%, or %MODIFICATION% upgrade."""
 
             
     # in this file the display_name is often omitted, if it is identical to the name. I am too lazy to add those manually (though running the translation script would automatically do so). As this will pop up with every new card, I add those tags here

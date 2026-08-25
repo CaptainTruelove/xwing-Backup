@@ -1946,6 +1946,31 @@ exportObj.basicCardData = ->
                 [ 2, 2, 2, 2, 2, 0]
                 [ 0, 0, 2, 0, 0, 3]
             ]
+                    "Customized N-1 Fighter":
+            name: "Customized N-1 Fighter"
+            xws: "Customized N-1 Fighter".canonicalize()
+            factions: ["Scum and Villainy"]
+            attack: 2
+            agility: 2
+            hull: 3
+            shields: 2
+            chassis: "Blackmarket Modifications"
+            actions: [
+                "Focus"
+                "Lock"
+                "Barrel Roll"
+                "R-> Evade"
+                "Boost"
+                "R-> Evade"
+            ]
+            maneuvers: [
+                [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ]
+                [ 0, 2, 3, 2, 0, 0, 0, 0, 0, 0 ]
+                [ 2, 1, 1, 1, 2, 0, 0, 0, 0, 0 ]
+                [ 2, 1, 1, 1, 2, 0, 3, 3, 0, 0 ]
+                [ 0, 0, 2, 0, 0, 0, 0, 0, 0, 0 ]
+                [ 0, 0, 2, 0, 0, 3, 0, 0, 0, 0 ]
+            ]
 
         # Epic Section
         "CR90 Corellian Corvette":
@@ -15588,6 +15613,26 @@ exportObj.basicCardData = ->
                 "Proton Bombs"
             ]
         }
+        {
+            name: "The Mandalorian (Customized N-1 Fighter)"
+            canonical_name: 'The Mandalorian'.canonicalize()
+            xws: "Customized N-1 Fighter"
+            id: 742
+            faction: "Scum and Villainy"
+            ship: "Customized N-1 Fighter"
+            skill: 5
+            points: 40
+            keyword: ["Mandalorian"]
+            unique: true
+            slots: [
+                "Talent"
+                "Astromech"
+                "Torpedo"
+                "Modification"
+                "Title"
+                "BlackMarket"
+            ]
+        }
     ]
 
     upgradesById: [
@@ -21551,6 +21596,9 @@ exportObj.basicCardData = ->
         {
             name: "Formed Up"
             id: 54
+        }
+        {  name: "Blackmarket Modifications"
+            id: 55
         }
     ]
 
